@@ -3,7 +3,7 @@
 ## 說明
 
 - 以 [Google Sheet](https://docs.google.com/spreadsheets/d/1WFxqI3Ow_9GC_h5Xd7NUy_b1X-U8Ptb-u-arLGYtmGQ/edit#gid=0) 記錄研討會資料
-- 每次 DCIT repo 有人為推新的內容或每經過 8 小時， DCIT 的 Github Action 會抓取 Google sheet 資料更新 README 和 HTML
+- DCIT 的更新由 Github Action 每一小時會抓取 Google sheet 資料更新 README 和 HTML
 
 ## Architecture
 
