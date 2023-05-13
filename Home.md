@@ -8,6 +8,6 @@
 ## Architecture
 
 - [API repository](https://github.com/IvanWei/dcit-gas)
-- [HTML file](https://github.com/IvanWei/developer-conferences-in-taiwan/tree/master/docs)
+- [HTML file](https://github.com/IvanWei/dcit-web-calendar)
 
 ![DCIT architecture](https://user-images.githubusercontent.com/6157049/96213592-fc33a780-0fab-11eb-9d23-232a2b6f2e1d.png)
